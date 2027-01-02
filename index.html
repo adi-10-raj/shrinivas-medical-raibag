@@ -274,4 +274,152 @@
             <button type="button" class="chip" data-item="All Types of Medicine">All Types of Medicine</button>
             <button type="button" class="chip" data-item="Generic Medicine">Generic Medicine</button>
             <button type="button" class="chip" data-item="Baby Products">Baby Products</button>
-                        <button type="bu
+                        <button type="button" class="chip" data-item="Ice Cream King">Ice Cream King</button>
+          </div>
+          <form class="checker-form" id="checkerForm">
+            <input id="medInput" class="checker-input" type="text" placeholder="Type medicine name, baby product, or ice cream..." />
+            <button type="submit" class="checker-btn">Message on WhatsApp →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="departments" style="padding-top: 10px;">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-label">Medical Store Items</span>
+          <h2 class="sec-title">Available at Our Store</h2>
+          <p class="sec-desc">Medicines, baby care, and general store essentials under one roof in Raibag.</p>
+        </div>
+        <div class="bento">
+          <article class="bento-card featured"><div class="icon-box">💊</div><h3>All Types of Medicine</h3><p>Complete range of prescription and over-the-counter medicines available at our counter.</p></article>
+          <article class="bento-card"><div class="icon-box">🩺</div><h3>Generic Medicine</h3><p>Affordable and reliable generic medicines for everyday and regular prescriptions.</p></article>
+          <article class="bento-card"><div class="icon-box">👶</div><h3>Baby Products</h3><p>Essential baby care products for infants and toddlers.</p></article>
+          <article class="bento-card"><div class="icon-box">🍦</div><h3>Ice Cream King</h3><p>Chilled Ice Cream King treats available right at the general store.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="timeline-section" id="how">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-label">How to Order</span>
+          <h2 class="sec-title">Send Your Prescription in 3 Steps</h2>
+          <p class="sec-desc">Message us ahead on WhatsApp so we can check stock before you visit.</p>
+        </div>
+        <div class="timeline" id="rxTimeline">
+          <div class="timeline-rail" aria-hidden="true"></div>
+          <div class="timeline-fill" id="timelineFill" aria-hidden="true"></div>
+          <div class="step"><span class="step-node"></span><div class="step-num">Step 01</div><h3>Take a Photo</h3><p>Snap a clear photo of your prescription or write down the items you need.</p></div>
+          <div class="step"><span class="step-node"></span><div class="step-num">Step 02</div><h3>Send on WhatsApp</h3><p>Tap “Send Prescription on WhatsApp” and share it directly to +91 90608 70143.</p></div>
+          <div class="step"><span class="step-node"></span><div class="step-num">Step 03</div><h3>Confirm &amp; Pick Up</h3><p>We confirm availability and keep your order ready at Nandikurli Road, Gadde Plot.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" style="padding: 50px 0 10px;">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-label">Inside Our Store</span>
+          <h2 class="sec-title">Store Photos</h2>
+          <p class="sec-desc">A quick look at Shrinivas Medical and General Store on Nandikurli Road.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="./shop1.jpg" alt="Shrinivas Medical Front View" /><div class="gallery-caption">Store Front — Nandikurli Road</div></div>
+          <div class="gallery-item"><img src="./shop2.jpg" alt="Medicine Counter" /><div class="gallery-caption">Medicine Counter &amp; Baby Products</div></div>
+          <div class="gallery-item"><img src="./shop3.jpg" alt="Ice Cream King and General Store" /><div class="gallery-caption">General Store &amp; Ice Cream King</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="container">
+        <div class="visit-card">
+          <div>
+            <span class="sec-label" style="color: var(--mint-bright);">Visit Us</span>
+            <h2 class="sec-title" style="color:#fff;">Shrinivas Medical &amp; <span class="serif-italic" style="color:var(--mint-bright);">General Store</span></h2>
+            <p style="color:#b7dcd6; margin-bottom:24px; max-width:460px;">Visit our store on Nandikurli Road, Gadde Plot, Raibag, or reach out on WhatsApp for quick enquiries.</p>
+            <div class="hero-cta-group">
+              <a href="#" class="btn-primary js-maps-btn">Open in Google Maps →</a>
+              <button type="button" class="btn-ghost" id="copyAddrBtn">Copy Address</button>
+              <span class="copy-toast" id="copyToast">Copied!</span>
+            </div>
+          </div>
+          <div class="visit-meta">
+            <div class="meta-row"><span>Address</span><strong>Nandikurli Road, Gadde Plot, Raibag, Karnataka 591317</strong></div>
+            <div class="meta-row"><span>Phone &amp; WhatsApp</span><strong>+91 90608 70143</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container"><p>&copy; 2026 <strong>Shrinivas Medical and General Store, Raibag</strong>.</p></div></footer>
+
+  <nav class="mobile-dock" aria-label="Quick actions">
+    <a href="#" class="dock-link js-call-btn">📞 Call</a>
+    <a href="#" class="dock-link main js-wa-rx">💬 WhatsApp</a>
+    <a href="#" class="dock-link js-maps-btn">📍 Map</a>
+  </nav>
+
+  <script>
+    const CONFIG = { phone: "919060870143", address: "Nandikurli Road, Gadde Plot, Raibag, Karnataka 591317" };
+    const MAPS_URL = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Shrinivas Medical and General Store " + CONFIG.address);
+    const makeWaUrl = (text) => `https://wa.me/${CONFIG.phone}?text=${encodeURIComponent(text)}`;
+
+    document.querySelectorAll(".js-call-btn").forEach(el => el.href = `tel:+${CONFIG.phone}`);
+    document.querySelectorAll(".js-maps-btn").forEach(el => { el.href = MAPS_URL; el.target = "_blank"; el.rel = "noopener"; });
+    document.querySelectorAll(".js-wa-rx").forEach(el => {
+      el.href = makeWaUrl("Hello Shrinivas Medical and General Store, I would like to send a prescription / check medicine availability.");
+      el.target = "_blank"; el.rel = "noopener";
+    });
+
+    const menuBtn = document.getElementById("menuBtn");
+    const navDrawer = document.getElementById("navDrawer");
+    menuBtn.addEventListener("click", () => navDrawer.classList.toggle("open"));
+    navDrawer.querySelectorAll("a").forEach(link => link.addEventListener("click", () => navDrawer.classList.remove("open")));
+
+    const scrollBar = document.getElementById("scrollProgress");
+    const timeline = document.getElementById("rxTimeline");
+    const timelineFill = document.getElementById("timelineFill");
+
+    function updateScrollAnimations() {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      if (docHeight > 0) scrollBar.style.transform = `scaleX(${Math.min(1, Math.max(0, window.scrollY / docHeight))})`;
+
+      if (timeline && timelineFill) {
+        const rect = timeline.getBoundingClientRect();
+        const start = window.innerHeight * 0.78;
+        const progress = (start - rect.top) / rect.height;
+        timelineFill.style.transform = `scaleY(${Math.min(1, Math.max(0, progress))})`;
+      }
+    }
+    window.addEventListener("scroll", updateScrollAnimations, { passive: true });
+    updateScrollAnimations();
+
+    const medInput = document.getElementById("medInput");
+    document.querySelectorAll("#quickChips .chip").forEach(chip => {
+      chip.addEventListener("click", () => {
+        document.querySelectorAll("#quickChips .chip").forEach(c => c.classList.remove("active"));
+        chip.classList.add("active");
+        medInput.value = chip.dataset.item;
+        medInput.focus();
+      });
+    });
+
+    document.getElementById("checkerForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const query = medInput.value.trim() || "medicines / store items";
+      window.open(makeWaUrl(`Hello Shrinivas Medical and General Store, please check availability for: ${query}`), "_blank", "noopener");
+    });
+
+    document.getElementById("copyAddrBtn").addEventListener("click", async () => {
+      const toast = document.getElementById("copyToast");
+      try { await navigator.clipboard.writeText("Shrinivas Medical and General Store, " + CONFIG.address); } catch (_) {}
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2000);
+    });
+  </script>
+</body>
+</html>
+
